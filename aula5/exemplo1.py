@@ -1,0 +1,10 @@
+linguagem = "Python"
+
+for i in linguagem:
+    print(i)
+
+for i in range(5):
+    print(i)
+
+for _ in range(5):
+    print("aula")
